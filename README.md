@@ -1,6 +1,6 @@
-# learn9
+# rei_app
 
-CoreUI
+A new Flutter project.
 
 ## Getting Started
 
